@@ -4,9 +4,9 @@ import InlineImageModal from "../modal/InlineImageModal";
 import BgSectionEditModal from "../modal/BgSectionEditModal";
 import { YoutubeModal } from "../modal/YoutubeModal";
 import type { OverlayKey } from "../../editor/extensions/backgroundSectionConstants";
-import { icons } from "./toolbar/ToolbarIcons";
-import { Btn, Sep } from "./toolbar/ToolbarButton";
-import { HEADINGS } from "./toolbar/constants";
+import { icons } from "./ToolbarIcons";
+import { Btn, Sep } from "./ToolbarButton";
+import { HEADINGS } from "./constants";
 import LinkModal from "../modal/LinkModal";
 
 interface ToolbarProps {
