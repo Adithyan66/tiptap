@@ -1,15 +1,13 @@
-import { useState } from 'react'
-import './App.css'
-import TipTapEditor from './editor/TipTapEditoe'
+import TipTapEditor from "./editor/TipTapEditoe";
+
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
-    <>
-      <TipTapEditor/>
-    </>
-  )
+    <TipTapEditor
+      // initialContent="<p>!</p>"
+      // onChange={(html) => console.log(html)}
+    />
+  );
 }
 
-export default App
+export default App;

@@ -6,7 +6,10 @@ import TextAlign from "@tiptap/extension-text-align";
 import Link from "@tiptap/extension-link";
 import Image from "@tiptap/extension-image";
 import Toolbar from "../components/toolbar/ToolBar";
-
+import { BackgroundSection } from "./extensions/backgroundSection"
+import { YoutubeEmbed } from "./extensions/YoutubeEmbed";
+import { GLOBAL_STYLE } from "./globalStyle";
+import { YOUTUBE_STYLES } from "./youtubeEmbedStyles";
 
 interface TipTapEditorProps {
   initialContent?: string;
@@ -24,7 +27,8 @@ const TipTapEditor: React.FC<TipTapEditorProps> = ({
       TextAlign.configure({ types: ["heading", "paragraph"] }),
       Link.configure({ openOnClick: false }),
       Image,
-
+      BackgroundSection,
+      YoutubeEmbed,
     ],
     content: initialContent,
     editorProps: {
@@ -35,7 +39,8 @@ const TipTapEditor: React.FC<TipTapEditorProps> = ({
 
   return (
     <>
-
+      <style>{GLOBAL_STYLE}</style>
+      <style>{YOUTUBE_STYLES}</style>
 
       <div className="paper-shell">
         <div style={{ width: "100%", position: "sticky", top: 0, zIndex: 50 }}>

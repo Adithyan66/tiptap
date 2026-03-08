@@ -218,13 +218,17 @@ const Toolbar: React.FC<ToolbarProps> = ({ editor }) => {
           onClick={() => setShowBgInsert(true)}
           isAccent
           title="Insert Background Section — text floats over an image"
+          label="Background Image"
         >
           {icons.bgSection}
+          
         </Btn>
 
         <Btn
           onClick={() => setShowYoutube(true)}
+          isAccent
           title="Insert YouTube video"
+          label='Embed YouTube Video'
         >
           {icons.youtube}
         </Btn>
